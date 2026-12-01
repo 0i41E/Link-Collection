@@ -39,6 +39,11 @@ https://argfuscator.net/
 https://clickfix-wiki.github.io/
 <img width="1312" height="627" alt="image" src="https://github.com/user-attachments/assets/0b73f1ee-d1a3-48c2-84c8-338367d83ac0" />
 
+### Web based enumeration tool for Microsoft 365 Tenants (Nice database working with domains and company names)
+https://tenant.fyi/
+<img width="2168" height="494" alt="image" src="https://github.com/user-attachments/assets/50cfacbd-a707-4ec3-9aaa-95da016aae2d" />
+
+
 ### Web based enumeration tool for Microsoft 365 Tenants (Service currently unavailable - Method patched)
 https://domains.ourcloudnetwork.com/
 <img width="1426" height="679" alt="image" src="https://github.com/user-attachments/assets/b742f22b-dff0-42fd-be9d-6c45b184830f" />
